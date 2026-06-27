@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 AI Coding Assistant
 
 An intelligent AI-powered coding assistant built with Python, OpenAI's GPT, and Streamlit. It can generate code, explain code, detect bugs, optimize performance, convert between languages, and more.
@@ -315,3 +316,7 @@ For issues, questions, or suggestions:
 **Happy Coding! 🎉**
 
 Built with ❤️ for developers
+=======
+# Ai-coding-Assistant
+AI-powered coding assistant using Python, OpenAI GPT, and Streamlit
+>>>>>>> da96becb11362b585ff026e38e670b8b157165c4
